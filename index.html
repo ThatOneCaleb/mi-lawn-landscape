@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MI Lawn & Landscape — Landscape Design & Maintenance | Grand Rapids, MI</title>
+<meta name="description" content="MI Lawn & Landscape designs, builds, and maintains beautiful outdoor spaces across Grand Rapids and West Michigan. Landscape design, hardscaping, lawn care, and snow removal. Free quotes." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#20372a; --moss:#4a7a58; --clay:#c06b3e; --cream:#f4f1e8; --paper:#fbfaf5;
+  --sand:#e7e0cf; --ink:#1c261f; --muted:#66716a; --line:#ddd6c4;
+  --serif:'Fraunces',Georgia,serif; --sans:'Inter',system-ui,sans-serif; --max:1240px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none} img{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.02;letter-spacing:-0.02em}
+.eyebrow{font-family:var(--sans);font-weight:600;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--moss)}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:15px;padding:15px 28px;border-radius:2px;cursor:pointer;transition:.25s;border:1px solid var(--forest)}
+.btn-fill{background:var(--forest);color:var(--cream)}.btn-fill:hover{background:#16281d}
+.btn-out{background:transparent;color:var(--forest)}.btn-out:hover{background:var(--forest);color:var(--cream)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(251,250,245,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:80px}
+.brand{font-family:var(--serif);font-size:23px;font-weight:600;color:var(--forest);letter-spacing:-0.01em}
+.brand small{font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);display:block;font-weight:600;margin-top:-2px}
+.nav-links{display:flex;gap:34px}.nav-links a{font-size:14px;font-weight:500;color:var(--ink);opacity:.8}.nav-links a:hover{color:var(--moss);opacity:1}
+@media(max-width:900px){.nav-links{display:none}}
+
+/* hero — editorial asymmetric split */
+.hero{padding:70px 0 40px}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:end}
+.hero .eyebrow{margin-bottom:22px}
+.hero h1{font-size:clamp(46px,7vw,88px);font-weight:500;color:var(--forest)}
+.hero h1 em{font-style:italic;color:var(--clay)}
+.hero .lead{margin-top:26px;max-width:42ch;font-size:19px;color:var(--muted)}
+.hero .cta-row{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap}
+.hero .art{position:relative}
+.hero .art .main{aspect-ratio:3/4;border-radius:3px;background:#22402f center/cover}
+.hero .art .chip{position:absolute;left:-34px;bottom:34px;background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:16px 20px;max-width:210px;box-shadow:0 20px 40px -24px rgba(0,0,0,.3)}
+.hero .art .chip b{font-family:var(--serif);font-size:15px;display:block;color:var(--forest);margin-bottom:2px}
+.hero .art .chip span{font-size:13px;color:var(--muted)}
+@media(max-width:900px){.hero .grid{grid-template-columns:1fr;gap:36px}.hero .art .chip{left:auto;right:20px}}
+
+/* marquee ribbon */
+.ribbon{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;background:var(--cream);margin-top:60px}
+.ribbon .track{display:flex;gap:60px;white-space:nowrap;padding:18px 0;animation:slide 30s linear infinite;font-family:var(--serif);font-size:22px;color:var(--forest);opacity:.85}
+.ribbon .track span{display:inline-flex;gap:60px}
+.ribbon .track i{font-style:normal;color:var(--clay)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* services — numbered editorial list */
+.services{padding:110px 0}
+.services .head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:20px}
+.services h2{font-size:clamp(32px,4.6vw,54px);font-weight:500;color:var(--forest)}
+.services .head p{color:var(--muted);font-size:17px}
+.slist{border-top:1px solid var(--line)}
+.srow{display:grid;grid-template-columns:70px 1fr auto;gap:28px;align-items:center;padding:30px 6px;border-bottom:1px solid var(--line);transition:.3s;cursor:default}
+.srow:hover{background:var(--cream);padding-left:20px}
+.srow .no{font-family:var(--serif);font-size:20px;color:var(--clay)}
+.srow .n{font-family:var(--serif);font-size:clamp(24px,3vw,34px);font-weight:500;color:var(--forest)}
+.srow .d{color:var(--muted);font-size:15px;max-width:52ch;margin-top:4px}
+.srow .arrow{font-size:22px;color:var(--moss);opacity:0;transform:translateX(-8px);transition:.3s}
+.srow:hover .arrow{opacity:1;transform:none}
+@media(max-width:900px){.services .head{grid-template-columns:1fr}.srow{grid-template-columns:44px 1fr;gap:16px}.srow .arrow{display:none}}
+
+/* full-bleed image band */
+.band{height:64vh;min-height:440px;background:#22402f center/cover;position:relative;display:flex;align-items:flex-end}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent,rgba(20,35,26,.75))}
+.band .cap{position:relative;z-index:2;color:var(--cream);padding:48px 0}
+.band .cap h2{font-size:clamp(30px,4.4vw,52px);font-weight:500;max-width:18ch}
+
+/* process */
+.process{padding:110px 0}
+.psteps{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;margin-top:50px}
+.pstep .k{font-family:var(--serif);font-size:15px;color:var(--clay);letter-spacing:.1em}
+.pstep h3{font-size:26px;font-weight:500;color:var(--forest);margin:10px 0 8px}
+.pstep p{color:var(--muted);font-size:15px}
+.pstep{border-top:2px solid var(--forest);padding-top:20px}
+@media(max-width:900px){.psteps{grid-template-columns:1fr;gap:28px}}
+
+/* cta */
+.cta{background:var(--forest);color:var(--cream);padding:110px 0;text-align:center}
+.cta h2{font-size:clamp(34px,5.4vw,64px);font-weight:500;margin-bottom:16px}
+.cta h2 em{font-style:italic;color:#e6a97e}
+.cta p{opacity:.85;font-size:18px;margin-bottom:32px}
+.cta .btn-cream{background:var(--cream);color:var(--forest);border-color:var(--cream)}.cta .btn-cream:hover{background:#fff}
+
+/* footer */
+footer{background:var(--ink);color:#b6c2ba;padding:70px 0 32px}
+.foot{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+.foot .brand{color:var(--cream);font-size:26px;margin-bottom:12px}
+.foot h4{color:var(--cream);font-family:var(--sans);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+.foot a,.foot p{font-size:15px;line-height:1.9;color:#a7b3ab}.foot a:hover{color:var(--cream)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:46px;padding-top:22px;font-size:13px;color:#7c8981;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:900px){.foot{grid-template-columns:1fr 1fr}}
+
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+nav.scrolled{box-shadow:0 8px 30px -14px rgba(0,0,0,.18)}
+@media(prefers-reduced-motion:reduce){.ribbon .track{animation:none}.rv{transition:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap nav-in">
+    <a href="#" class="brand">MI Lawn<small>&amp; Landscape</small></a>
+    <div class="nav-links"><a href="#services">Services</a><a href="#band">Our Work</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
+    <a href="#contact" class="btn btn-out" style="padding:11px 20px">Free Quote</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <div class="eyebrow rv">Landscape Design &amp; Care · Grand Rapids</div>
+        <h1 class="rv">Committed to excellence, <em>every season.</em></h1>
+        <p class="lead rv">Lawn maintenance, landscaping, tree care, and snow removal from a Grand Rapids crew that sweats the details.</p>
+        <div class="cta-row rv"><a href="#contact" class="btn btn-fill">Get a Free Quote</a><a href="#services" class="btn btn-out">What We Do</a></div>
+      </div>
+      <div class="art rv">
+        <div class="main" id="heroMain"></div>
+        <div class="chip"><b>Locally owned</b><span>Serving Grand Rapids &amp; West Michigan, one yard at a time.</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="ribbon"><div class="track"><span>Design <i>·</i> Build <i>·</i> Plant <i>·</i> Hardscape <i>·</i> Maintain <i>·</i> Snow <i>·</i></span><span>Design <i>·</i> Build <i>·</i> Plant <i>·</i> Hardscape <i>·</i> Maintain <i>·</i> Snow <i>·</i></span></div></div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="rv">Everything your landscape needs, from one local team.</h2>
+      <p class="rv">No juggling contractors. We handle the whole yard — the big transformation and the weekly upkeep that keeps it looking right.</p>
+    </div>
+    <div class="slist">
+      <div class="srow rv"><div class="no">01</div><div><div class="n">Landscape Design &amp; Build</div><div class="d">Custom plans and full installs that fit your home, your style, and your budget.</div></div><div class="arrow">→</div></div>
+      <div class="srow rv"><div class="no">02</div><div><div class="n">Lawn &amp; Garden Maintenance</div><div class="d">Mowing, edging, mulch, and seasonal care that keeps things sharp all year.</div></div><div class="arrow">→</div></div>
+      <div class="srow rv"><div class="no">03</div><div><div class="n">Hardscaping &amp; Patios</div><div class="d">Paver patios, walkways, retaining walls, and fire pits built to last decades.</div></div><div class="arrow">→</div></div>
+      <div class="srow rv"><div class="no">04</div><div><div class="n">Planting &amp; Gardens</div><div class="d">Trees, shrubs, and perennial beds chosen to thrive in the Michigan climate.</div></div><div class="arrow">→</div></div>
+      <div class="srow rv"><div class="no">05</div><div><div class="n">Seasonal Cleanups</div><div class="d">Spring wake-ups and fall leaf and bed cleanups that reset your yard.</div></div><div class="arrow">→</div></div>
+      <div class="srow rv"><div class="no">06</div><div><div class="n">Snow Removal</div><div class="d">Reliable residential and commercial plowing through West Michigan winters.</div></div><div class="arrow">→</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="band"><div id="bandBg" style="position:absolute;inset:0;background:inherit"></div>
+  <div class="wrap cap"><div class="eyebrow rv" style="color:#cdbf9f">Our work</div><h2 class="rv">Careful work that looks better every year.</h2></div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="head" style="max-width:640px"><div class="eyebrow rv">How it works</div><h2 class="rv" style="font-size:clamp(30px,4.4vw,50px);color:var(--forest);margin-top:12px">A simple process, start to finish.</h2></div>
+    <div class="psteps">
+      <div class="pstep rv"><div class="k">Step 01</div><h3>Free walkthrough</h3><p>We visit, listen to what you want, and talk through what's possible for your space and budget.</p></div>
+      <div class="pstep rv"><div class="k">Step 02</div><h3>A clear plan &amp; price</h3><p>You get a straightforward design and an upfront quote — no vague estimates or surprises.</p></div>
+      <div class="pstep rv"><div class="k">Step 03</div><h3>Build &amp; care for it</h3><p>Our crew does the work cleanly and on time, then keeps it looking great season after season.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="wrap rv">
+    <div class="eyebrow" style="color:#cdbf9f;justify-content:center;text-align:center">Grand Rapids &amp; West Michigan</div>
+    <h2 style="margin-top:14px">Ready for a yard you <em>love?</em></h2>
+    <p>Tell us what you're dreaming up and we'll put together a free, no-pressure quote.</p>
+    <a href="mailto:info@milawnandlandscape.com" class="btn btn-cream">Request Your Free Quote</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><div class="brand" style="font-family:var(--serif)">MI Lawn & Landscape</div><p>Design, build, and maintenance for beautiful outdoor spaces across Grand Rapids and West Michigan.</p></div>
+      <div><h4>Services</h4><a href="#services">Landscape Design</a><a href="#services">Lawn Care</a><a href="#services">Hardscaping</a><a href="#services">Snow Removal</a></div>
+      <div><h4>Contact</h4><p>1933 Will Ave NW<br>Grand Rapids, MI 49504</p><a href="mailto:info@milawnandlandscape.com">info@milawnandlandscape.com</a><a href="#contact">Request a quote</a></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 MI Lawn & Landscape</span><span>Locally owned · Serving West Michigan</span></div>
+  </div>
+</footer>
+
+<script>
+const IMG=(w,h,kw,l)=>`url("https://loremflickr.com/${w}/${h}/${kw}?lock=${l}")`;
+document.getElementById('heroMain').style.backgroundImage=IMG(800,1060,'lawn',11);
+document.querySelector('.band').style.backgroundImage=IMG(1700,900,'garden',14);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>{const s=[...el.parentElement.children].filter(c=>c.classList.contains('rv'));const i=s.indexOf(el);if(i>0)el.style.transitionDelay=(i*0.06).toFixed(2)+'s';io.observe(el);});
+const nv=document.querySelector('nav');addEventListener('scroll',()=>nv.classList.toggle('scrolled',scrollY>10),{passive:true});
+</script>
+</body>
+</html>
